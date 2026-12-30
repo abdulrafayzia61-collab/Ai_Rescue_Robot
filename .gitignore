@@ -1,0 +1,12 @@
+.venv/
+.mamba/
+tools/micromamba.exe
+__pycache__/
+.pytest_cache/
+*.pyc
+logs/*.log
+results/*.json
+!results/mission_20261228_195354.json
+!results/mission_20261228_195600.json
+!results/mission_20261230_220910.json
+!results/sensor_test.json

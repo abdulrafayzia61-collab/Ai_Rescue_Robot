@@ -1,0 +1,10 @@
+{
+  "sim": {"time_step": 0.0041666667, "control_hz": 20, "lidar_hz": 10, "camera_hz": 4, "realtime_factor": 2.0},
+  "robot": {"wheel_radius": 0.08, "wheel_separation": 0.36, "max_speed": 0.55, "max_turn": 1.8, "max_accel": 1.2, "motor_torque": 3.0},
+  "lidar": {"rays": 181, "range": 6.0, "noise_std": 0.005},
+  "camera": {"width": 320, "height": 240, "vfov": 60, "near": 0.05, "far": 10.0, "coverage_range": 3.5, "min_pixels": 40},
+  "proximity": {"stop": 0.27, "slow": 0.6, "range": 0.8},
+  "hazard": {"range": 2.5, "margin": 0.25},
+  "map": {"resolution": 0.1, "inflation": 0.28, "soft_radius": 0.55},
+  "mission": {"timeout": 600, "briefed_victim_count": 3, "interaction_distance": 0.9, "max_recoveries": 25}
+}
